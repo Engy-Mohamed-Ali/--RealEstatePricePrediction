@@ -121,8 +121,8 @@ RealEstatePricePrediction/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd RealEstatePricePrediction
+git clone https://github.com/Engy-Mohamed-Ali/--RealEstatePricePrediction.git
+cd --RealEstatePricePrediction
 ```
 
 Create and activate a virtual environment:
