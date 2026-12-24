@@ -1,0 +1,44 @@
+{
+    "model_comparison": [
+        {
+            "Model": "Gradient Boosting",
+            "MAE": 20232.224236171027,
+            "RMSE": 31254.165014610742
+        },
+        {
+            "Model": "Random Forest",
+            "MAE": 20924.975710670486,
+            "RMSE": 33183.42623718737
+        },
+        {
+            "Model": "Lasso",
+            "MAE": 21435.017165849993,
+            "RMSE": 33928.22475989074
+        },
+        {
+            "Model": "Ridge",
+            "MAE": 21520.813259182112,
+            "RMSE": 34001.29737391775
+        },
+        {
+            "Model": "Linear Regression",
+            "MAE": 21637.451020826597,
+            "RMSE": 34167.377831655685
+        },
+        {
+            "Model": "Baseline",
+            "MAE": 56340.48362027112,
+            "RMSE": 77051.13745698765
+        }
+    ],
+    "best_model": "Gradient Boosting",
+    "test_mae": 18478.99,
+    "test_rmse": 27339.25,
+    "best_parameters": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 3,
+        "model__n_estimators": 200
+    },
+    "best_cv_rmse": 31218.41,
+    "model_file": "best_model.pkl"
+}
